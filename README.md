@@ -1,6 +1,6 @@
 # AI ChatBot
 
-AI chatbot with chat history, user memory and web search. Next.js, Groq, Tavily and PostgreSQL.
+AI chatbot with chat history, user memory and web search. Next.js, Groq, Tavily and MongoDB.
 
 **Live:** https://llm-frontend-ten.vercel.app
 
@@ -13,7 +13,7 @@ AI chatbot with chat history, user memory and web search. Next.js, Groq, Tavily 
 
 ## Tech stack
 
-Next.js, TypeScript, Groq SDK, Tavily, Prisma, PostgreSQL
+Next.js, TypeScript, Groq SDK, Tavily, Prisma, MongoDB
 
 ## Run locally
 

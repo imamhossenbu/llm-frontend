@@ -1,8 +1,23 @@
+<div align="center">
+
+<img src="docs/images/cover.webp" width="100%" alt="AI ChatBot screenshots">
+
 # AI ChatBot
 
-AI chatbot with chat history, user memory and web search. Next.js, Groq, Tavily and MongoDB.
+**AI chatbot with chat history, user memory and web search**
 
-**Live:** https://llm-frontend-ten.vercel.app
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js">
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+<img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" alt="Prisma">
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB">
+<img src="https://img.shields.io/badge/Groq-F55036?style=flat-square" alt="Groq">
+
+<a href="https://llm-frontend-ten.vercel.app"><b>Live site</b></a>
+
+</div>
+
+---
 
 ## Features
 
